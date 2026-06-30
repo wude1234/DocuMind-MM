@@ -1,0 +1,57 @@
+# Python / local runtime
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local logs and temp files
+logs/
+tmp/
+*.log
+
+# Personal / interview / resume materials
+INTERVIEW_*.md
+RESUME_*.md
+*面试*
+*简历*
+*张瑞瑞*
+多模态算法-*.pdf
+
+# Large/generated document and index artifacts
+*.pdf
+pdf/
+indexes/
+.byaldi/
+data/blocks/
+data/mineru_outputs/
+data/page_images/
+data/raw_docs/
+data/registry/
+data/milvus_poc/pdfs/
+outputs/
+
+# Keep small public benchmark summaries if intentionally added.
+!outputs/
+!outputs/evaluation/
+!outputs/evaluation/*_metrics.json
+!outputs/evaluation/*_results.md
+!outputs/evaluation/*_failure_report.md
+
+# Keep curated public Milvus POC source data and manifest.
+!data/
+!data/milvus_poc/
+!data/milvus_poc/manifest.json
+!data/milvus_poc/source_docs/
+!data/milvus_poc/source_docs/**
+
+# Secrets / environment
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*

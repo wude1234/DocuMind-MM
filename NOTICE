@@ -1,0 +1,10 @@
+DocuMind-MM
+
+This project includes a curated Milvus technical-support POC dataset.
+The dataset is derived from public Milvus documentation and rewritten for
+evaluation/demo purposes. Milvus documentation is published by the Milvus
+project at https://github.com/milvus-io/milvus-docs under the Apache License
+2.0. Source URLs for each curated document are listed in MILVUS_DATASET_CARD.md
+and data/milvus_poc/manifest.json.
+
+No private company data is included in the intended public release.

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DocuMind-MM</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">DocuMind-MM</p>
+        <h1>Long Document Hybrid QA</h1>
+        <p class="sub">MinerU + BGE + Byaldi/ColQwen + evidence guards. 用于查看答案、证据、高亮图和调试信息。</p>
+      </div>
+      <button id="refresh" class="ghost">刷新文档</button>
+    </section>
+
+    <section class="panel controls">
+      <label>
+        检索范围
+        <select id="doc"></select>
+      </label>
+      <label>
+        模式
+        <select id="mode">
+          <option value="multi-hybrid">multi-hybrid</option>
+          <option value="hybrid">hybrid</option>
+          <option value="text-rag">text-rag</option>
+        </select>
+      </label>
+      <label>
+        Top K
+        <input id="topK" type="number" value="5" min="1" max="20" />
+      </label>
+    </section>
+
+    <section class="panel ask">
+      <textarea id="question" rows="3">表 1 中 TokeBi 相比 SDXL 在 GenEval 上提升了多少？</textarea>
+      <div class="examples">
+        <button data-q="这篇论文的标题是什么？">标题</button>
+        <button data-q="表 1 中 TokeBi 相比 SDXL 在 GenEval 上提升了多少？">Table 1</button>
+        <button data-q="Figure 7 说明 TokeBi 对 token geometry 有什么影响？">Figure 7</button>
+        <button data-q="论文提到 TokeBi 的局限是什么？">Limitations</button>
+      </div>
+      <button id="query" class="primary">查询</button>
+      <button id="runEval" class="ghost">运行评测</button>
+    </section>
+
+    <section class="grid">
+      <article class="panel answer-card">
+        <div class="section-title">答案</div>
+        <div id="status" class="status">等待查询</div>
+        <div id="routedDocs" class="routed-docs"></div>
+        <div id="answer" class="answer"></div>
+        <div id="validation" class="validation"></div>
+      </article>
+      <article class="panel image-card">
+        <div class="section-title">高亮图</div>
+        <img id="highlight" alt="highlighted evidence" />
+      </article>
+    </section>
+
+    <section class="grid bottom">
+      <article class="panel">
+        <div class="section-title">证据</div>
+        <div id="evidence" class="evidence"></div>
+      </article>
+      <article class="panel">
+        <div class="section-title">文档摘要 / Debug</div>
+        <div id="summary" class="summary"></div>
+        <div id="evalPanel" class="eval-panel"></div>
+        <pre id="debug"></pre>
+      </article>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

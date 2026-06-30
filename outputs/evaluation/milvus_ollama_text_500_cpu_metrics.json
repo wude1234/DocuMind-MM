@@ -1,0 +1,31 @@
+{
+  "schema": "documind-mm.v3.metrics",
+  "inputs": [
+    "outputs/evaluation/milvus_ollama_text_500_cpu.csv"
+  ],
+  "total_rows": 500,
+  "metrics_note": "retrieval_recall_at_k uses evidence_page_hit from evaluate_rag.py. bbox_iou is reserved until eval cases include ground-truth and predicted bbox columns.",
+  "modes": {
+    "text-rag+ollama_text500_cpu": {
+      "cases": 500,
+      "answer_hit": 0.988,
+      "evidence_text_hit": 0.988,
+      "evidence_page_hit": 0.996,
+      "retrieval_recall_at_k": 0.996,
+      "visual_recall_at_k": 0.0,
+      "expected_hit": 0.988,
+      "citation_hit": 1.0,
+      "llm_generation_rate": 1.0,
+      "text_generation_rate": 1.0,
+      "vlm_generation_rate": 0.0,
+      "avg_latency_sec": 0.9368,
+      "avg_api_latency_sec": 0.8793,
+      "avg_retrieved_blocks": 2.906,
+      "avg_retrieved_pages": 0.0,
+      "avg_visual_page_blocks": 0.0,
+      "numeric_guard_rate": 0.0,
+      "answer_rewrite_rate": 0.0,
+      "bbox_iou": null
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{"doc_id":"v2_remote_verify_2","question":"这份文档讲了什么？","expected":"upload and query flow","expected_page":1}
+{"doc_id":"v2_remote_verify_2","question":"这是不是 DocuMind-MM 的样例 PDF？","expected":"DocuMind-MM sample PDF","expected_page":1}

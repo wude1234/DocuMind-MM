@@ -1,0 +1,578 @@
+[
+  {
+    "doc_id": "milvus_install_standalone_docker_compose",
+    "title": "Milvus Docker Compose Standalone Deployment",
+    "source_url": "https://milvus.io/docs/install_standalone-docker-compose.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_install_standalone_docker_compose.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_install_standalone_docker_compose.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "standalone",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_configure_docker",
+    "title": "Milvus Docker Compose Configuration",
+    "source_url": "https://milvus.io/docs/configure-docker.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_configure_docker.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_configure_docker.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "standalone",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_authenticate",
+    "title": "Milvus Authentication and Token Usage",
+    "source_url": "https://milvus.io/docs/authenticate.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_authenticate.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_authenticate.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "auth",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_users_and_roles",
+    "title": "Milvus Users and Roles",
+    "source_url": "https://milvus.io/docs/users_and_roles.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_users_and_roles.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_users_and_roles.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "rbac",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_single_vector_search",
+    "title": "Milvus Basic Vector Search",
+    "source_url": "https://milvus.io/docs/single-vector-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_single_vector_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_single_vector_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "vector_search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_hybrid_search",
+    "title": "Milvus Hybrid Search",
+    "source_url": "https://milvus.io/docs/hybrid_search_with_milvus.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_hybrid_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_hybrid_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "hybrid_search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshooting",
+    "title": "Milvus Troubleshooting",
+    "source_url": "https://milvus.io/docs/troubleshooting.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshooting.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshooting.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "operations",
+      "document_type": "troubleshooting",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_manage_databases",
+    "title": "Milvus Database Administration",
+    "source_url": "https://milvus.io/docs/manage_databases.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_manage_databases.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_manage_databases.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "database",
+      "document_type": "administration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_manage_collections",
+    "title": "Milvus Collection Administration",
+    "source_url": "https://milvus.io/docs/manage-collections.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_manage_collections.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_manage_collections.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "collection",
+      "document_type": "administration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_index_vector_fields",
+    "title": "Milvus Vector Index Fields",
+    "source_url": "https://milvus.io/docs/index-vector-fields.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_index_vector_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_index_vector_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "index",
+      "document_type": "index",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_install_cluster_helm",
+    "title": "Milvus Cluster Deployment with Helm",
+    "source_url": "https://milvus.io/docs/install_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_install_cluster_helm.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_install_cluster_helm.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_configure_helm_values",
+    "title": "Milvus Helm Values Configuration",
+    "source_url": "https://milvus.io/docs/configure-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_configure_helm_values.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_configure_helm_values.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_upgrade_cluster_helm",
+    "title": "Milvus Cluster Upgrade with Helm",
+    "source_url": "https://milvus.io/docs/upgrade_milvus_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_upgrade_cluster_helm.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_upgrade_cluster_helm.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "upgrade",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_backup_restore",
+    "title": "Milvus Backup and Restore Operations",
+    "source_url": "https://milvus.io/docs/milvus_backup_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_backup_restore.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_backup_restore.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "backup",
+      "document_type": "backup",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_monitoring_alerts",
+    "title": "Milvus Monitoring and Alerting",
+    "source_url": "https://milvus.io/docs/monitor.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_monitoring_alerts.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_monitoring_alerts.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "observability",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_resource_groups",
+    "title": "Milvus Resource Group Operations",
+    "source_url": "https://milvus.io/docs/manage_resource_group.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_resource_groups.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_resource_groups.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "resource_group",
+      "document_type": "resource_management",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_quota_and_limits",
+    "title": "Milvus Quota and Limits",
+    "source_url": "https://milvus.io/docs/configure_quota_limits.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_quota_and_limits.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_quota_and_limits.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "quota",
+      "document_type": "quota",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_bulk_import",
+    "title": "Milvus Bulk Import Workflow",
+    "source_url": "https://milvus.io/docs/import-data.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_bulk_import.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_bulk_import.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "data_ingestion",
+      "document_type": "ingestion",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_insert_upsert_delete",
+    "title": "Milvus Insert Upsert and Delete",
+    "source_url": "https://milvus.io/docs/insert-update-delete.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_insert_upsert_delete.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_insert_upsert_delete.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "data_mutation",
+      "document_type": "mutation",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_partitions_partition_key",
+    "title": "Milvus Partitions and Partition Key",
+    "source_url": "https://milvus.io/docs/use-partition-key.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_partitions_partition_key.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_partitions_partition_key.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "partition",
+      "document_type": "partition",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_scalar_filtering",
+    "title": "Milvus Scalar Filtering Rules",
+    "source_url": "https://milvus.io/docs/filtered-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_scalar_filtering.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_scalar_filtering.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "filtering",
+      "document_type": "filtering",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_consistency_levels",
+    "title": "Milvus Consistency Levels",
+    "source_url": "https://milvus.io/docs/consistency.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_consistency_levels.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_consistency_levels.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "consistency",
+      "document_type": "consistency",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_load_release_replicas",
+    "title": "Milvus Load Release and Replicas",
+    "source_url": "https://milvus.io/docs/load-and-release.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_load_release_replicas.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_load_release_replicas.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "query_node",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_compaction",
+    "title": "Milvus Compaction and Storage Reclaim",
+    "source_url": "https://milvus.io/docs/compact-data.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_compaction.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_compaction.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "maintenance",
+      "document_type": "maintenance",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_schema_dynamic_fields",
+    "title": "Milvus Schema and Dynamic Fields",
+    "source_url": "https://milvus.io/docs/schema.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_schema_dynamic_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_schema_dynamic_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "schema",
+      "document_type": "schema",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_json_array_fields",
+    "title": "Milvus JSON and Array Fields",
+    "source_url": "https://milvus.io/docs/use-json-fields.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_json_array_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_json_array_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "schema",
+      "document_type": "schema",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_full_text_search",
+    "title": "Milvus Full Text Search",
+    "source_url": "https://milvus.io/docs/full-text-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_full_text_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_full_text_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_range_search",
+    "title": "Milvus Range Search",
+    "source_url": "https://milvus.io/docs/range-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_range_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_range_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshoot_search_quality",
+    "title": "Milvus Search Quality Troubleshooting",
+    "source_url": "https://milvus.io/docs/single-vector-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshoot_search_quality.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshoot_search_quality.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search_quality",
+      "document_type": "troubleshooting",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshoot_latency",
+    "title": "Milvus Latency Troubleshooting",
+    "source_url": "https://milvus.io/docs/performance_faq.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshoot_latency.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshoot_latency.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "performance",
+      "document_type": "performance",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_cluster_architecture",
+    "title": "Milvus Cluster Architecture Visual Runbook",
+    "source_url": "https://milvus.io/docs/architecture_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_cluster_architecture.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_cluster_architecture.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "architecture",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_monitoring_dashboard",
+    "title": "Milvus Monitoring Dashboard Visual Runbook",
+    "source_url": "https://milvus.io/docs/monitor.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_monitoring_dashboard.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_monitoring_dashboard.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "observability",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_k8s_pod_status",
+    "title": "Milvus Kubernetes Pod Status Visual Runbook",
+    "source_url": "https://milvus.io/docs/install_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_k8s_pod_status.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_k8s_pod_status.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_ports_components_table",
+    "title": "Milvus Ports and Components Visual Reference",
+    "source_url": "https://milvus.io/docs/install_standalone-docker-compose.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_ports_components_table.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_ports_components_table.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "networking",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_incident_flowchart",
+    "title": "Milvus Incident Triage Flowchart",
+    "source_url": "https://milvus.io/docs/troubleshooting.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_incident_flowchart.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_incident_flowchart.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "troubleshooting",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_backup_restore_flow",
+    "title": "Milvus Backup Restore Visual Flow",
+    "source_url": "https://milvus.io/docs/milvus_backup_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_backup_restore_flow.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_backup_restore_flow.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "backup",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  }
+]
