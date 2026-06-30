@@ -37,9 +37,12 @@ outputs/
 # Keep small public benchmark summaries if intentionally added.
 !outputs/
 !outputs/evaluation/
-!outputs/evaluation/*_metrics.json
-!outputs/evaluation/*_results.md
-!outputs/evaluation/*_failure_report.md
+outputs/evaluation/*
+!outputs/evaluation/milvus_ollama_text_500_cpu_metrics.json
+!outputs/evaluation/milvus_ollama_text_500_cpu_results.md
+!outputs/evaluation/milvus_ollama_vl_167_cpu18g_metrics.json
+!outputs/evaluation/milvus_ollama_vl_167_cpu18g_results.md
+!outputs/evaluation/milvus_ollama_vl_167_cpu18g_failure_report.md
 
 # Keep curated public Milvus POC source data and manifest.
 !data/
