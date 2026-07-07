@@ -1,0 +1,1714 @@
+[
+  {
+    "doc_id": "milvus_install_standalone_docker_compose",
+    "title": "Milvus Docker Compose Standalone Deployment",
+    "source_url": "https://milvus.io/docs/install_standalone-docker-compose.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_install_standalone_docker_compose.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_install_standalone_docker_compose.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "standalone",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_configure_docker",
+    "title": "Milvus Docker Compose Configuration",
+    "source_url": "https://milvus.io/docs/configure-docker.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_configure_docker.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_configure_docker.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "standalone",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_authenticate",
+    "title": "Milvus Authentication and Token Usage",
+    "source_url": "https://milvus.io/docs/authenticate.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_authenticate.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_authenticate.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "auth",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_users_and_roles",
+    "title": "Milvus Users and Roles",
+    "source_url": "https://milvus.io/docs/users_and_roles.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_users_and_roles.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_users_and_roles.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "rbac",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_single_vector_search",
+    "title": "Milvus Basic Vector Search",
+    "source_url": "https://milvus.io/docs/single-vector-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_single_vector_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_single_vector_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "vector_search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_hybrid_search",
+    "title": "Milvus Hybrid Search",
+    "source_url": "https://milvus.io/docs/hybrid_search_with_milvus.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_hybrid_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_hybrid_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "hybrid_search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshooting",
+    "title": "Milvus Troubleshooting",
+    "source_url": "https://milvus.io/docs/troubleshooting.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshooting.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshooting.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "operations",
+      "document_type": "troubleshooting",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_manage_databases",
+    "title": "Milvus Database Administration",
+    "source_url": "https://milvus.io/docs/manage_databases.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_manage_databases.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_manage_databases.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "database",
+      "document_type": "administration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_manage_collections",
+    "title": "Milvus Collection Administration",
+    "source_url": "https://milvus.io/docs/manage-collections.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_manage_collections.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_manage_collections.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "collection",
+      "document_type": "administration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_index_vector_fields",
+    "title": "Milvus Vector Index Fields",
+    "source_url": "https://milvus.io/docs/index-vector-fields.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_index_vector_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_index_vector_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "index",
+      "document_type": "index",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_install_cluster_helm",
+    "title": "Milvus Cluster Deployment with Helm",
+    "source_url": "https://milvus.io/docs/install_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_install_cluster_helm.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_install_cluster_helm.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_configure_helm_values",
+    "title": "Milvus Helm Values Configuration",
+    "source_url": "https://milvus.io/docs/configure-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_configure_helm_values.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_configure_helm_values.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_upgrade_cluster_helm",
+    "title": "Milvus Cluster Upgrade with Helm",
+    "source_url": "https://milvus.io/docs/upgrade_milvus_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_upgrade_cluster_helm.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_upgrade_cluster_helm.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "upgrade",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_backup_restore",
+    "title": "Milvus Backup and Restore Operations",
+    "source_url": "https://milvus.io/docs/milvus_backup_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_backup_restore.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_backup_restore.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "backup",
+      "document_type": "backup",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_monitoring_alerts",
+    "title": "Milvus Monitoring and Alerting",
+    "source_url": "https://milvus.io/docs/monitor.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_monitoring_alerts.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_monitoring_alerts.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "observability",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_resource_groups",
+    "title": "Milvus Resource Group Operations",
+    "source_url": "https://milvus.io/docs/manage_resource_group.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_resource_groups.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_resource_groups.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "resource_group",
+      "document_type": "resource_management",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_quota_and_limits",
+    "title": "Milvus Quota and Limits",
+    "source_url": "https://milvus.io/docs/configure_quota_limits.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_quota_and_limits.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_quota_and_limits.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "quota",
+      "document_type": "quota",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_bulk_import",
+    "title": "Milvus Bulk Import Workflow",
+    "source_url": "https://milvus.io/docs/import-data.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_bulk_import.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_bulk_import.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "data_ingestion",
+      "document_type": "ingestion",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_insert_upsert_delete",
+    "title": "Milvus Insert Upsert and Delete",
+    "source_url": "https://milvus.io/docs/insert-update-delete.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_insert_upsert_delete.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_insert_upsert_delete.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "data_mutation",
+      "document_type": "mutation",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_partitions_partition_key",
+    "title": "Milvus Partitions and Partition Key",
+    "source_url": "https://milvus.io/docs/use-partition-key.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_partitions_partition_key.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_partitions_partition_key.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "partition",
+      "document_type": "partition",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_scalar_filtering",
+    "title": "Milvus Scalar Filtering Rules",
+    "source_url": "https://milvus.io/docs/filtered-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_scalar_filtering.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_scalar_filtering.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "filtering",
+      "document_type": "filtering",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_consistency_levels",
+    "title": "Milvus Consistency Levels",
+    "source_url": "https://milvus.io/docs/consistency.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_consistency_levels.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_consistency_levels.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "consistency",
+      "document_type": "consistency",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_load_release_replicas",
+    "title": "Milvus Load Release and Replicas",
+    "source_url": "https://milvus.io/docs/load-and-release.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_load_release_replicas.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_load_release_replicas.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "query_node",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_compaction",
+    "title": "Milvus Compaction and Storage Reclaim",
+    "source_url": "https://milvus.io/docs/compact-data.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_compaction.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_compaction.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "maintenance",
+      "document_type": "maintenance",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_schema_dynamic_fields",
+    "title": "Milvus Schema and Dynamic Fields",
+    "source_url": "https://milvus.io/docs/schema.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_schema_dynamic_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_schema_dynamic_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "schema",
+      "document_type": "schema",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_json_array_fields",
+    "title": "Milvus JSON and Array Fields",
+    "source_url": "https://milvus.io/docs/use-json-fields.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_json_array_fields.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_json_array_fields.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "schema",
+      "document_type": "schema",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_full_text_search",
+    "title": "Milvus Full Text Search",
+    "source_url": "https://milvus.io/docs/full-text-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_full_text_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_full_text_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_range_search",
+    "title": "Milvus Range Search",
+    "source_url": "https://milvus.io/docs/range-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_range_search.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_range_search.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search",
+      "document_type": "search",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshoot_search_quality",
+    "title": "Milvus Search Quality Troubleshooting",
+    "source_url": "https://milvus.io/docs/single-vector-search.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshoot_search_quality.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshoot_search_quality.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "search_quality",
+      "document_type": "troubleshooting",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_troubleshoot_latency",
+    "title": "Milvus Latency Troubleshooting",
+    "source_url": "https://milvus.io/docs/performance_faq.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_troubleshoot_latency.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_troubleshoot_latency.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "performance",
+      "document_type": "performance",
+      "product_version": "latest",
+      "source": "official_docs",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_cluster_architecture",
+    "title": "Milvus Cluster Architecture Visual Runbook",
+    "source_url": "https://milvus.io/docs/architecture_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_cluster_architecture.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_cluster_architecture.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "architecture",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_monitoring_dashboard",
+    "title": "Milvus Monitoring Dashboard Visual Runbook",
+    "source_url": "https://milvus.io/docs/monitor.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_monitoring_dashboard.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_monitoring_dashboard.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "observability",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_k8s_pod_status",
+    "title": "Milvus Kubernetes Pod Status Visual Runbook",
+    "source_url": "https://milvus.io/docs/install_cluster-helm.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_k8s_pod_status.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_k8s_pod_status.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "cluster",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_ports_components_table",
+    "title": "Milvus Ports and Components Visual Reference",
+    "source_url": "https://milvus.io/docs/install_standalone-docker-compose.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_ports_components_table.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_ports_components_table.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "networking",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_incident_flowchart",
+    "title": "Milvus Incident Triage Flowchart",
+    "source_url": "https://milvus.io/docs/troubleshooting.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_incident_flowchart.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_incident_flowchart.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "troubleshooting",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "milvus_visual_backup_restore_flow",
+    "title": "Milvus Backup Restore Visual Flow",
+    "source_url": "https://milvus.io/docs/milvus_backup_overview.md",
+    "markdown_path": "data/milvus_poc/source_docs/milvus_visual_backup_restore_flow.md",
+    "pdf_path": "data/milvus_poc/pdfs/milvus_visual_backup_restore_flow.pdf",
+    "metadata": {
+      "product": "Milvus",
+      "component": "backup",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "curated_visual_poc",
+      "permission_group": "tech_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_cluster_installation",
+    "title": "Kubernetes Cluster Installation Readiness",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_cluster_installation.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_cluster_installation.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "cluster",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_pod_lifecycle",
+    "title": "Kubernetes Pod Lifecycle and CrashLoopBackOff",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_pod_lifecycle.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_pod_lifecycle.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "pod",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_service_networking",
+    "title": "Kubernetes Service Networking and Endpoint Checks",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_service_networking.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_service_networking.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "service",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_ingress_tls",
+    "title": "Kubernetes Ingress TLS and Routing",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_ingress_tls.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_ingress_tls.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "ingress",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_storage_pvc",
+    "title": "Kubernetes Persistent Volume and PVC Pending",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_storage_pvc.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_storage_pvc.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "persistent_volume",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_rbac_access",
+    "title": "Kubernetes RBAC Authorization Checks",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_rbac_access.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_rbac_access.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "rbac",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_configmap_secret",
+    "title": "Kubernetes ConfigMap and Secret Rollout",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_configmap_secret.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_configmap_secret.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "config",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_hpa_scaling",
+    "title": "Kubernetes HPA Scaling and Metrics",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_hpa_scaling.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_hpa_scaling.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "autoscaling",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_node_pressure",
+    "title": "Kubernetes Node Pressure and Eviction",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_node_pressure.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_node_pressure.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "node",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_dns_debug",
+    "title": "Kubernetes CoreDNS and Service DNS",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_dns_debug.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_dns_debug.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "dns",
+      "document_type": "networking",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_job_cronjob",
+    "title": "Kubernetes Job and CronJob Failures",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_job_cronjob.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_job_cronjob.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "batch",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "k8s_upgrade_drain",
+    "title": "Kubernetes Node Drain and Cluster Upgrade",
+    "source_url": "https://kubernetes.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/k8s_upgrade_drain.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/k8s_upgrade_drain.pdf",
+    "metadata": {
+      "product": "Kubernetes",
+      "component": "cluster",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_chart_install",
+    "title": "Helm Chart Install and Release Verification",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_chart_install.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_chart_install.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "chart",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_values_override",
+    "title": "Helm Values Override and Rendered Manifest",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_values_override.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_values_override.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "values",
+      "document_type": "configuration",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_upgrade_rollback",
+    "title": "Helm Helm Upgrade and Rollback",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_upgrade_rollback.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_upgrade_rollback.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "release",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_dependency_update",
+    "title": "Helm Chart Dependency Update",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_dependency_update.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_dependency_update.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "dependency",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_namespace_scope",
+    "title": "Helm Helm Namespace and Ownership",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_namespace_scope.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_namespace_scope.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "namespace",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "helm_hooks_jobs",
+    "title": "Helm Helm Hooks and Job Cleanup",
+    "source_url": "https://helm.sh/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/helm_hooks_jobs.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/helm_hooks_jobs.pdf",
+    "metadata": {
+      "product": "Helm",
+      "component": "hooks",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_compose_services",
+    "title": "Docker Docker Compose Service Status",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_compose_services.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_compose_services.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "compose",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_container_logs",
+    "title": "Docker Container Logs and Restart Policy",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_container_logs.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_container_logs.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "container",
+      "document_type": "troubleshooting",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_image_pull",
+    "title": "Docker Image Pull and Registry Access",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_image_pull.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_image_pull.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "image",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_network_ports",
+    "title": "Docker Docker Network and Port Mapping",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_network_ports.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_network_ports.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "network",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_volumes_data",
+    "title": "Docker Docker Volumes and Persistent Data",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_volumes_data.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_volumes_data.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "volume",
+      "document_type": "storage",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "docker_resource_limits",
+    "title": "Docker Container Resource Limits",
+    "source_url": "https://docs.docker.com/",
+    "markdown_path": "data/ai_infra_poc/source_docs/docker_resource_limits.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/docker_resource_limits.pdf",
+    "metadata": {
+      "product": "Docker",
+      "component": "runtime",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_deployment_distributed",
+    "title": "MinIO Distributed Object Storage Deployment",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_deployment_distributed.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_deployment_distributed.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "object_storage",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_s3_credentials",
+    "title": "MinIO S3 Access Key and Secret Key",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_s3_credentials.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_s3_credentials.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "credentials",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_bucket_policy",
+    "title": "MinIO Bucket Policy and Permissions",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_bucket_policy.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_bucket_policy.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "bucket",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_lifecycle_retention",
+    "title": "MinIO Lifecycle and Retention Rules",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_lifecycle_retention.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_lifecycle_retention.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "lifecycle",
+      "document_type": "governance",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_replication",
+    "title": "MinIO Bucket Replication and DR",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_replication.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_replication.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "replication",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_healing",
+    "title": "MinIO Object Healing and Drive Failure",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_healing.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_healing.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "healing",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "minio_monitoring_metrics",
+    "title": "MinIO MinIO Metrics and Alerts",
+    "source_url": "https://docs.min.io/",
+    "markdown_path": "data/ai_infra_poc/source_docs/minio_monitoring_metrics.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/minio_monitoring_metrics.pdf",
+    "metadata": {
+      "product": "MinIO",
+      "component": "metrics",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_cluster_health",
+    "title": "etcd Cluster Health and Member Status",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_cluster_health.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_cluster_health.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "cluster",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_snapshot_restore",
+    "title": "etcd Snapshot Backup and Restore",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_snapshot_restore.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_snapshot_restore.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "snapshot",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_defrag_compaction",
+    "title": "etcd Defrag and Compaction",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_defrag_compaction.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_defrag_compaction.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "storage",
+      "document_type": "maintenance",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_latency_performance",
+    "title": "etcd etcd Latency and Performance",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_latency_performance.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_latency_performance.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "latency",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_tls_auth",
+    "title": "etcd TLS and Client Authentication",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_tls_auth.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_tls_auth.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "tls",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "etcd_watchers_events",
+    "title": "etcd Watchers and Event Backlog",
+    "source_url": "https://etcd.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/etcd_watchers_events.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/etcd_watchers_events.pdf",
+    "metadata": {
+      "product": "etcd",
+      "component": "watch",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_scrape_targets",
+    "title": "Prometheus Scrape Targets and Service Discovery",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_scrape_targets.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_scrape_targets.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "scrape",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_alert_rules",
+    "title": "Prometheus Alert Rules and Alertmanager",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_alert_rules.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_alert_rules.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "alerts",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_promql_debug",
+    "title": "Prometheus PromQL Query Debugging",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_promql_debug.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_promql_debug.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "promql",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_tsdb_storage",
+    "title": "Prometheus TSDB Storage and Retention",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_tsdb_storage.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_tsdb_storage.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "tsdb",
+      "document_type": "storage",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_remote_write",
+    "title": "Prometheus Remote Write Pipeline",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_remote_write.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_remote_write.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "remote_write",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "prometheus_recording_rules",
+    "title": "Prometheus Recording Rules and Dashboards",
+    "source_url": "https://prometheus.io/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/prometheus_recording_rules.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/prometheus_recording_rules.pdf",
+    "metadata": {
+      "product": "Prometheus",
+      "component": "rules",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_datasource_prometheus",
+    "title": "Grafana Prometheus Datasource Configuration",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_datasource_prometheus.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_datasource_prometheus.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "datasource",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_dashboard_variables",
+    "title": "Grafana Dashboard Variables and Templating",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_dashboard_variables.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_dashboard_variables.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "dashboard",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_alerting_contact",
+    "title": "Grafana Grafana Alerting Contact Points",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_alerting_contact.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_alerting_contact.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "alerting",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_panel_query",
+    "title": "Grafana Panel Query and Time Range",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_panel_query.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_panel_query.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "panel",
+      "document_type": "observability",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_dashboard_provisioning",
+    "title": "Grafana Dashboard Provisioning",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_dashboard_provisioning.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_dashboard_provisioning.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "provisioning",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "grafana_auth_rbac",
+    "title": "Grafana Grafana Auth and Folder Permissions",
+    "source_url": "https://grafana.com/docs/grafana/latest/",
+    "markdown_path": "data/ai_infra_poc/source_docs/grafana_auth_rbac.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/grafana_auth_rbac.pdf",
+    "metadata": {
+      "product": "Grafana",
+      "component": "rbac",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_openai_server",
+    "title": "vLLM OpenAI Compatible Serving",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_openai_server.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_openai_server.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "api_server",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_gpu_memory",
+    "title": "vLLM GPU Memory and OOM",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_gpu_memory.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_gpu_memory.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "gpu",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_kv_cache",
+    "title": "vLLM KV Cache Capacity and Context Length",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_kv_cache.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_kv_cache.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "kv_cache",
+      "document_type": "performance",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_quantization",
+    "title": "vLLM Quantization and Model Loading",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_quantization.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_quantization.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "model",
+      "document_type": "serving",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_lora_serving",
+    "title": "vLLM LoRA Adapter Serving",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_lora_serving.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_lora_serving.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "lora",
+      "document_type": "serving",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_k8s_helm",
+    "title": "vLLM vLLM on Kubernetes and Helm",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_k8s_helm.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_k8s_helm.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "kubernetes",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "vllm_metrics",
+    "title": "vLLM vLLM Metrics and Observability",
+    "source_url": "https://docs.vllm.ai/",
+    "markdown_path": "data/ai_infra_poc/source_docs/vllm_metrics.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/vllm_metrics.pdf",
+    "metadata": {
+      "product": "vLLM",
+      "component": "metrics",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "gpu_operator_driver_daemonset",
+    "title": "NVIDIA GPU Operator Driver DaemonSet Readiness",
+    "source_url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/",
+    "markdown_path": "data/ai_infra_poc/source_docs/gpu_operator_driver_daemonset.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/gpu_operator_driver_daemonset.pdf",
+    "metadata": {
+      "product": "NVIDIA GPU Operator",
+      "component": "driver",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "gpu_operator_device_plugin",
+    "title": "NVIDIA GPU Operator Device Plugin and GPU Allocation",
+    "source_url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/",
+    "markdown_path": "data/ai_infra_poc/source_docs/gpu_operator_device_plugin.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/gpu_operator_device_plugin.pdf",
+    "metadata": {
+      "product": "NVIDIA GPU Operator",
+      "component": "device_plugin",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "gpu_operator_mig_strategy",
+    "title": "NVIDIA GPU Operator MIG Strategy and Partitioning",
+    "source_url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/",
+    "markdown_path": "data/ai_infra_poc/source_docs/gpu_operator_mig_strategy.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/gpu_operator_mig_strategy.pdf",
+    "metadata": {
+      "product": "NVIDIA GPU Operator",
+      "component": "mig",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "gpu_operator_dcgm_exporter",
+    "title": "NVIDIA GPU Operator DCGM Exporter Metrics",
+    "source_url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/",
+    "markdown_path": "data/ai_infra_poc/source_docs/gpu_operator_dcgm_exporter.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/gpu_operator_dcgm_exporter.pdf",
+    "metadata": {
+      "product": "NVIDIA GPU Operator",
+      "component": "dcgm",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "gpu_operator_toolkit_runtime",
+    "title": "NVIDIA GPU Operator Container Toolkit Runtime",
+    "source_url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/",
+    "markdown_path": "data/ai_infra_poc/source_docs/gpu_operator_toolkit_runtime.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/gpu_operator_toolkit_runtime.pdf",
+    "metadata": {
+      "product": "NVIDIA GPU Operator",
+      "component": "runtime",
+      "document_type": "deployment",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "kafka_broker_cluster",
+    "title": "Apache Kafka Broker Cluster and Controller",
+    "source_url": "https://kafka.apache.org/documentation/",
+    "markdown_path": "data/ai_infra_poc/source_docs/kafka_broker_cluster.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/kafka_broker_cluster.pdf",
+    "metadata": {
+      "product": "Apache Kafka",
+      "component": "broker",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "kafka_topic_partitions",
+    "title": "Apache Kafka Topic Partitions and Replication",
+    "source_url": "https://kafka.apache.org/documentation/",
+    "markdown_path": "data/ai_infra_poc/source_docs/kafka_topic_partitions.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/kafka_topic_partitions.pdf",
+    "metadata": {
+      "product": "Apache Kafka",
+      "component": "topic",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "kafka_consumer_lag",
+    "title": "Apache Kafka Consumer Lag Troubleshooting",
+    "source_url": "https://kafka.apache.org/documentation/",
+    "markdown_path": "data/ai_infra_poc/source_docs/kafka_consumer_lag.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/kafka_consumer_lag.pdf",
+    "metadata": {
+      "product": "Apache Kafka",
+      "component": "consumer",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "kafka_security_sasl_tls",
+    "title": "Apache Kafka SASL TLS Authentication",
+    "source_url": "https://kafka.apache.org/documentation/",
+    "markdown_path": "data/ai_infra_poc/source_docs/kafka_security_sasl_tls.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/kafka_security_sasl_tls.pdf",
+    "metadata": {
+      "product": "Apache Kafka",
+      "component": "auth",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "kafka_retention_storage",
+    "title": "Apache Kafka Retention and Log Storage",
+    "source_url": "https://kafka.apache.org/documentation/",
+    "markdown_path": "data/ai_infra_poc/source_docs/kafka_retention_storage.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/kafka_retention_storage.pdf",
+    "metadata": {
+      "product": "Apache Kafka",
+      "component": "log",
+      "document_type": "storage",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "pulsar_broker_bookkeeper",
+    "title": "Apache Pulsar Broker and BookKeeper Health",
+    "source_url": "https://pulsar.apache.org/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/pulsar_broker_bookkeeper.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/pulsar_broker_bookkeeper.pdf",
+    "metadata": {
+      "product": "Apache Pulsar",
+      "component": "broker",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "pulsar_namespace_topic",
+    "title": "Apache Pulsar Namespace and Topic Policies",
+    "source_url": "https://pulsar.apache.org/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/pulsar_namespace_topic.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/pulsar_namespace_topic.pdf",
+    "metadata": {
+      "product": "Apache Pulsar",
+      "component": "namespace",
+      "document_type": "operations",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "pulsar_subscription_backlog",
+    "title": "Apache Pulsar Subscription Backlog and Consumer Lag",
+    "source_url": "https://pulsar.apache.org/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/pulsar_subscription_backlog.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/pulsar_subscription_backlog.pdf",
+    "metadata": {
+      "product": "Apache Pulsar",
+      "component": "subscription",
+      "document_type": "visual",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "pulsar_auth_tls",
+    "title": "Apache Pulsar Pulsar Auth and TLS",
+    "source_url": "https://pulsar.apache.org/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/pulsar_auth_tls.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/pulsar_auth_tls.pdf",
+    "metadata": {
+      "product": "Apache Pulsar",
+      "component": "auth",
+      "document_type": "security",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  },
+  {
+    "doc_id": "pulsar_tiered_storage",
+    "title": "Apache Pulsar Tiered Storage and Offload",
+    "source_url": "https://pulsar.apache.org/docs/",
+    "markdown_path": "data/ai_infra_poc/source_docs/pulsar_tiered_storage.md",
+    "pdf_path": "data/ai_infra_poc/pdfs/pulsar_tiered_storage.pdf",
+    "metadata": {
+      "product": "Apache Pulsar",
+      "component": "tiered_storage",
+      "document_type": "storage",
+      "product_version": "latest",
+      "source": "official_docs_curated",
+      "permission_group": "ai_infra_support",
+      "effective_status": "active"
+    }
+  }
+]

@@ -20,7 +20,8 @@
 - 支持异步上传任务：`/upload_async` + `/status/{task_id}`
 - 支持文档 registry：`/documents` + `/documents/{doc_id}`
 - 支持轻量评测：API eval、CSV 回归评测、V3 Markdown/JSON 指标表
-- 支持就业版 Milvus 技术支持 POC：业务元数据过滤、36 份 POC PDF、500 条评测问题（333 条文本、167 条视觉）、视觉型图表/表格 PDF、BGE/mock/reranker 对比
+- 支持 Milvus 技术支持 POC：业务元数据过滤、36 份 POC PDF、500 条评测问题（333 条文本、167 条视觉）、视觉型图表/表格 PDF、BGE/mock/reranker 对比
+- 支持 AI 基础设施运维支持扩展数据：合并 Milvus、Kubernetes、Helm、Docker、MinIO、etcd、Prometheus/Grafana、vLLM、GPU Operator、Kafka/Pulsar，形成 107 份文档、1058 条评测问题、299 条视觉问题
 
 ## 当前范围
 
@@ -46,14 +47,14 @@
 
 未完成：
 
-- 批量评测集扩展到更多真实 PDF
+- 生产级数据仍需继续接入更多真实客户工单、版本化文档和人工标注 bbox
 - Qwen-VL 页面图答案默认仍关闭，避免慢查询影响稳定性
 - bbox IoU 需要带 bbox 标注的评测集后再正式启用
 - VLM 输出仍是 Ollama 自然语言结果，尚未做完整 JSON answer parser / transformers backend
 
 ## Milvus 技术支持 POC
 
-就业展示版场景：
+基础场景：
 
 ```text
 面向 Milvus 私有化部署与技术支持场景的企业复杂文档 RAG 系统
@@ -63,13 +64,68 @@
 
 关键文档：
 
-- [算法设计](MILVUS_SUPPORT_RAG_ALGORITHM_DESIGN.md)
-- [项目总结](MILVUS_SUPPORT_RAG_PROJECT_SUMMARY.md)
 - [数据集说明](MILVUS_DATASET_CARD.md)
 - [典型问答案例](MILVUS_SUPPORT_RAG_QA_EXAMPLES.md)
-- [开发计划](/home/zrr/study/work2/DOCUMIND_MILVUS_SUPPORT_RAG_DEVELOPMENT_PLAN.md)
+- [AI Infra 扩展数据集说明](AI_INFRA_DATASET_CARD.md)
 
-生成并索引 POC 数据：
+## AI 基础设施运维支持扩展数据
+
+扩展场景：
+
+```text
+面向 AI 基础设施私有化部署、运维排障和售后技术支持的多模态 RAG 系统
+```
+
+在 Milvus 技术支持 POC 的基础上，新增 Kubernetes、Helm、Docker、MinIO、etcd、Prometheus、Grafana、vLLM、NVIDIA GPU Operator、Apache Kafka 和 Apache Pulsar 等公开官方文档的整理版支持文档，覆盖容器编排、Helm 发布、对象存储、元数据存储、监控告警、大模型推理服务、GPU 运维和消息队列排障。
+
+当前扩展规模：
+
+```text
+Milvus 基础文档：36 份
+新增 AI 基础设施文档：71 份
+合并文档：107 份
+Milvus 基础评测：500 条
+新增扩展评测：558 条
+合并评测：1058 条
+合并视觉评测：299 条
+```
+
+生成扩展数据：
+
+```bash
+/home/zrr/anaconda3/envs/documind_mm/bin/python scripts/build_ai_infra_poc_data.py
+```
+
+主要输出：
+
+```text
+data/ai_infra_poc/manifest.json
+data/ai_infra_poc/source_docs/
+data/ai_infra_poc/pdfs/
+eval_cases.ai_infra_extra.jsonl
+eval_cases.ai_infra_full.jsonl
+eval_cases.ai_infra.visual_extra.jsonl
+eval_cases.ai_infra.visual_full.jsonl
+AI_INFRA_DATASET_CARD.md
+```
+
+索引扩展数据：
+
+```bash
+EMBEDDING_BACKEND=bge \
+EMBEDDING_PROVIDER=hf \
+EMBEDDING_MODEL_NAME=/home/zrr/models/bge-small-zh-v1.5 \
+EMBEDDING_DEVICES=cpu \
+EMBEDDING_USE_FP16=0 \
+COLLECTION_NAME=documind_text_ai_infra_bge_support_v1 \
+VISUAL_INDEX_BACKEND=mock \
+PARSER_BACKEND=simple \
+/home/zrr/anaconda3/envs/documind_mm/bin/python scripts/index_milvus_poc_docs.py \
+  --manifest data/ai_infra_poc/manifest.json \
+  --parser-backend simple
+```
+
+生成并索引 Milvus POC 数据：
 
 ```bash
 /home/zrr/anaconda3/envs/documind_mm/bin/python scripts/build_milvus_poc_docs.py \
